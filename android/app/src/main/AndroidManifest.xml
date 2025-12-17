@@ -3,6 +3,8 @@
         android:label="tripresevations"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+        <uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- Optional but recommended -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
